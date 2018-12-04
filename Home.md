@@ -23,11 +23,11 @@
 | Receive Buffer Size (For ns-3 stack) | 1MB                                 |
 | Send Buffer Size (For ns-3 stack)    | 1MB                                 |
 
-**Graphs for Congestion Window of Sender:**
+**Congestion Window Graph for Sender:**
 
 ![](images/CwndA.png)
 
 
-**Graphs for Outgoing Link of Router 1:**
+**Queue Length Graph for Outgoing Link of Router 1:**
 
 ![](images/queueSize.png)
