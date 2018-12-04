@@ -1,4 +1,4 @@
-## Results for validation of Linux Reno and ns-3 TCP New Reno
+## Results for validation of ns-3 TCP New Reno with Linux Reno
 
 **Following toplogy was used for the validation:**
 
