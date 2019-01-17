@@ -14,20 +14,20 @@
 | Queue Disc                           | FIFO                                |
 | Packet Size                          | 524 bytes payload (578 bytes total) |
 | Simulation Time                      | 10 to 300 seconds                   |
-| SACK                                 | Enable                              |
-| Window Scaling                       | Enable                              |
-| FACK (For Linux stack)               | Disable                             |
-| DSACK (For Linux stack)              | Disable                             |
+| SACK                                 | On                                  |
+| Window Scaling                       | On                                  |
+| FACK (For Linux stack)               | Off                                 |
+| DSACK (For Linux stack)              | Off                                 |
 | Delay Ack Count                      | 1                                   |
 | Initial Congestion Window            | 10                                  |
 | Receive Buffer Size (For ns-3 stack) | 1MB                                 |
 | Send Buffer Size (For ns-3 stack)    | 1MB                                 |
 
-**Congestion Window Graph for Sender:**
+**Congestion Window Plot for Sender:**
 
 ![](images/CwndA.png)
 
 
-**Queue Length Graph for Outgoing Link of Router 1:**
+**Queue Length Plot for Outgoing Link of Router 1:**
 
 ![](images/queueSize.png)
